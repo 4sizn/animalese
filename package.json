@@ -1,0 +1,15 @@
+{
+  "name": "animalese-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build:packages": "npm run build --workspace @animalese/core && npm run build --workspace @animalese/web",
+    "build": "npm run --workspaces build",
+    "test": "npm run --workspaces test",
+    "dev:demo": "npm run build:packages && npm run dev --workspace @animalese/demo"
+  }
+}

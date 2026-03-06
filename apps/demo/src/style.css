@@ -1,0 +1,73 @@
+:root {
+  color-scheme: light;
+  font-family: "Pretendard", "Noto Sans KR", sans-serif;
+  background: linear-gradient(135deg, #fff8ee, #eef6ff);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+}
+
+.app {
+  width: min(720px, 92vw);
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid #d8dfeb;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 10px 24px rgba(10, 22, 50, 0.08);
+}
+
+label {
+  display: grid;
+  gap: 6px;
+  margin: 12px 0;
+  font-size: 14px;
+}
+
+textarea,
+input,
+select,
+button {
+  border: 1px solid #c8d4e6;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.row {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+button {
+  background: #1d4ed8;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button#stop {
+  background: #0f172a;
+}
+
+#status {
+  margin-top: 14px;
+  background: #f7f9fc;
+  border-radius: 10px;
+  padding: 12px;
+  min-height: 48px;
+}
